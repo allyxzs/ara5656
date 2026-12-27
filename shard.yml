@@ -1,0 +1,10 @@
+name: ara5656
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Kitchen Safety Organizer — kitchen safety organizer with cards, collections, records and shared responsibilities (ARA 5656, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5656:
+    main: src/main.cr
